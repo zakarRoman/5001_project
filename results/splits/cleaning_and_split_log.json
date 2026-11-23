@@ -1,0 +1,64 @@
+{
+  "raw_rows": 5000,
+  "exact_duplicates_removed": 2,
+  "dedup_rows": 4998,
+  "missing_target_rows_removed": 0,
+  "negative_physical_activity_flagged_as_missing": 10,
+  "negative_physical_activity_in_train": 9,
+  "negative_physical_activity_in_test": 1,
+  "negative_pa_samples": [
+    {
+      "Physical_Activity_Hours": -0.1,
+      "Mental_Health_Score": 4.6
+    },
+    {
+      "Physical_Activity_Hours": -0.1,
+      "Mental_Health_Score": 5.2
+    },
+    {
+      "Physical_Activity_Hours": -0.3,
+      "Mental_Health_Score": 4.3
+    },
+    {
+      "Physical_Activity_Hours": -0.1,
+      "Mental_Health_Score": 4.4
+    },
+    {
+      "Physical_Activity_Hours": -0.2,
+      "Mental_Health_Score": 5.7
+    },
+    {
+      "Physical_Activity_Hours": -0.1,
+      "Mental_Health_Score": 6.2
+    },
+    {
+      "Physical_Activity_Hours": -0.4,
+      "Mental_Health_Score": 5.4
+    },
+    {
+      "Physical_Activity_Hours": -0.3,
+      "Mental_Health_Score": 4.5
+    },
+    {
+      "Physical_Activity_Hours": -0.2,
+      "Mental_Health_Score": 4.1
+    },
+    {
+      "Physical_Activity_Hours": -0.2,
+      "Mental_Health_Score": 4.5
+    }
+  ],
+  "train_rows": 3998,
+  "test_rows": 1000,
+  "test_fraction": 0.2000800320128051,
+  "cv_fold_sizes": {
+    "fold_0": 799,
+    "fold_1": 799,
+    "fold_2": 800,
+    "fold_3": 799,
+    "fold_4": 801
+  },
+  "repeated_profile_groups": 5,
+  "group_leakage_verified_zero": true,
+  "seed": 42
+}

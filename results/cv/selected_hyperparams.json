@@ -1,0 +1,110 @@
+{
+  "D": {
+    "Mean_Baseline": {},
+    "Ridge": {
+      "model__alpha": 1.0
+    },
+    "Random_Forest": {
+      "model__max_depth": null,
+      "model__max_features": "sqrt",
+      "model__min_samples_leaf": 2,
+      "model__n_estimators": 200
+    },
+    "Gradient_Boosting": {
+      "model__learning_rate": 0.1,
+      "model__max_depth": 4,
+      "model__n_estimators": 200,
+      "model__subsample": 0.8
+    }
+  },
+  "D+S": {
+    "Mean_Baseline": {},
+    "Ridge": {
+      "model__alpha": 0.1
+    },
+    "Random_Forest": {
+      "model__max_depth": null,
+      "model__max_features": 0.6,
+      "model__min_samples_leaf": 2,
+      "model__n_estimators": 200
+    },
+    "Gradient_Boosting": {
+      "model__learning_rate": 0.1,
+      "model__max_depth": 4,
+      "model__n_estimators": 200,
+      "model__subsample": 0.8
+    }
+  },
+  "D+L": {
+    "Mean_Baseline": {},
+    "Ridge": {
+      "model__alpha": 1.0
+    },
+    "Random_Forest": {
+      "model__max_depth": null,
+      "model__max_features": 0.6,
+      "model__min_samples_leaf": 2,
+      "model__n_estimators": 200
+    },
+    "Gradient_Boosting": {
+      "model__learning_rate": 0.1,
+      "model__max_depth": 4,
+      "model__n_estimators": 200,
+      "model__subsample": 0.8
+    }
+  },
+  "S+L": {
+    "Mean_Baseline": {},
+    "Ridge": {
+      "model__alpha": 1.0
+    },
+    "Random_Forest": {
+      "model__max_depth": null,
+      "model__max_features": 0.6,
+      "model__min_samples_leaf": 2,
+      "model__n_estimators": 200
+    },
+    "Gradient_Boosting": {
+      "model__learning_rate": 0.1,
+      "model__max_depth": 4,
+      "model__n_estimators": 200,
+      "model__subsample": 0.8
+    }
+  },
+  "D+S+L": {
+    "Mean_Baseline": {},
+    "Ridge": {
+      "model__alpha": 0.1
+    },
+    "Random_Forest": {
+      "model__max_depth": null,
+      "model__max_features": 0.6,
+      "model__min_samples_leaf": 2,
+      "model__n_estimators": 200
+    },
+    "Gradient_Boosting": {
+      "model__learning_rate": 0.1,
+      "model__max_depth": 4,
+      "model__n_estimators": 200,
+      "model__subsample": 0.8
+    }
+  },
+  "D+S+L+Stress": {
+    "Mean_Baseline": {},
+    "Ridge": {
+      "model__alpha": 0.1
+    },
+    "Random_Forest": {
+      "model__max_depth": null,
+      "model__max_features": 0.6,
+      "model__min_samples_leaf": 2,
+      "model__n_estimators": 200
+    },
+    "Gradient_Boosting": {
+      "model__learning_rate": 0.1,
+      "model__max_depth": 4,
+      "model__n_estimators": 200,
+      "model__subsample": 0.8
+    }
+  }
+}
